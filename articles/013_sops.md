@@ -289,5 +289,14 @@ SOPS への理解が深まったところで、先ほど挙げなかったもの
 SOPS は Mozilla で開発され、現在は CNCF のサンドボックスプロジェクト[^cncf-sandbox] としてメンテナンスされています。
 Flux、Terraform の provider、sops-nix など色々なツールが SOPS に対応してきており、とてもアツいので、ぜひこの機会に採用を検討してみてください。
 
+## 参考
+
+- [SOPS 公式ドキュメント](https://getsops.io/docs/)
+- [getsops/sops (GitHub)](https://github.com/getsops/sops)
+- [FiloSottile/age (GitHub)](https://github.com/FiloSottile/age)
+- [Mic92/ssh-to-age (GitHub)](https://github.com/Mic92/ssh-to-age)
+- [SOPS | CNCF](https://www.cncf.io/projects/sops/)
+- [エンベロープ暗号化 | Google Cloud KMS](https://cloud.google.com/kms/docs/envelope-encryption?hl=ja)
+
 [^dek-encryption]: age を利用する場合。KMS の場合は、KMS の中にある鍵で暗号化する
 [^cncf-sandbox]: 初期段階だが、今後の発展が期待されるプロジェクトが対象
