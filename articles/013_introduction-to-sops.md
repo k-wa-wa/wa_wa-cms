@@ -3,7 +3,7 @@ title: "SOPS を布教したい"
 emoji: "🖋"
 type: "tech"
 published: true
-published_at: 2026-11-30 02:55
+published_at: 2026-11-30 01:58
 ---
 
 ## はじめに
