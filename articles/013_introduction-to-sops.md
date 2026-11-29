@@ -40,13 +40,15 @@ SOPS を使うと次のようなメリットがあります。
     # Public key: age1xxx... を控える
     ```
 
-    Mac では SOPS が既定で読みに行く場所が `~/Library/Application Support/sops/age/keys.txt` なので、`~/.zshrc` などで鍵ファイルの場所を指定しておきます (Linux では不要です)。
+    :::details Mac では
+    SOPS が既定で読みに行く場所が `~/Library/Application Support/sops/age/keys.txt` なので、`~/.zshrc` などで鍵ファイルの場所を指定しておきます (Linux では不要です)。
 
     ```bash
     export SOPS_AGE_KEY_FILE=~/.config/sops/age/keys.txt
     ```
+    :::
 
-    <details><summary>すでに何かで使用している SSH 鍵がある場合にはそれを利用しても OK です (流出時の共倒れリスクは考慮に入れてください)。</summary>
+    :::details すでに何かで使用している SSH 鍵がある場合にはそれを利用しても OK です (流出時の共倒れリスクは考慮に入れてください)。
 
     ssh-to-age を利用します。利用できるのは ed25519 の鍵のみです。
 
@@ -62,7 +64,7 @@ SOPS を使うと次のようなメリットがあります。
     ssh-to-age -private-key -i ~/.ssh/id_ed25519 > ~/.config/sops/age/keys.txt
     chmod 600 ~/.config/sops/age/keys.txt
     ```
-    </details>
+    :::
 
 2. リポジトリ直下に `.sops.yaml` ファイルを配置
 
